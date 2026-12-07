@@ -1,0 +1,114 @@
+[
+  {
+    "id": "LOG-1762703B",
+    "timestamp": "2026-12-07T18:16:48+00:00",
+    "reference_date": "2026-12-04",
+    "action_type": "CRM_CHECK_RUN",
+    "lead_id": null,
+    "details": "Checked 5 leads: 3 High, 1 overdue, 3 missing follow-up, 2 duplicate-flagged. AI succeeded: 5/5."
+  },
+  {
+    "id": "LOG-4AFC384F",
+    "timestamp": "2026-12-07T18:16:44+00:00",
+    "reference_date": "2026-12-04",
+    "action_type": "DUPLICATE_ACKNOWLEDGED",
+    "lead_id": "L-104",
+    "details": "Duplicate warning acknowledged for Aarav Mehta (L-104); both records preserved."
+  },
+  {
+    "id": "LOG-8B0A27FF",
+    "timestamp": "2026-12-07T18:15:37+00:00",
+    "reference_date": "2026-12-04",
+    "action_type": "CRM_CHECK_RUN",
+    "lead_id": null,
+    "details": "Checked 5 leads: 3 High, 1 overdue, 3 missing follow-up, 2 duplicate-flagged. AI succeeded: 5/5."
+  },
+  {
+    "id": "LOG-20C055CA",
+    "timestamp": "2026-12-07T18:14:24+00:00",
+    "reference_date": "2026-12-04",
+    "action_type": "CRM_CHECK_RUN",
+    "lead_id": null,
+    "details": "Checked 5 leads: 3 High, 1 overdue, 3 missing follow-up, 2 duplicate-flagged. AI succeeded: 5/5."
+  },
+  {
+    "id": "LOG-7C6C58C0",
+    "timestamp": "2026-12-07T18:05:49+00:00",
+    "reference_date": "2026-12-04",
+    "action_type": "CRM_CHECK_RUN",
+    "lead_id": null,
+    "details": "Checked 5 leads: 4 High, 1 overdue, 3 missing follow-up, 2 duplicate-flagged. AI succeeded: 5/5."
+  },
+  {
+    "id": "LOG-E17E46C2",
+    "timestamp": "2026-12-07T18:05:21+00:00",
+    "reference_date": "2026-12-04",
+    "action_type": "CRM_CHECK_RUN",
+    "lead_id": null,
+    "details": "Checked 5 leads: 4 High, 1 overdue, 3 missing follow-up, 2 duplicate-flagged. AI succeeded: 5/5."
+  },
+  {
+    "id": "LOG-CDAE4744",
+    "timestamp": "2026-12-07T18:02:39+00:00",
+    "reference_date": "2026-12-04",
+    "action_type": "AI_WARNING",
+    "lead_id": null,
+    "details": "AI unavailable/failed for 1 lead(s): Gemini API error (503): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  },
+  {
+    "id": "LOG-8ED808C6",
+    "timestamp": "2026-12-07T18:02:39+00:00",
+    "reference_date": "2026-12-04",
+    "action_type": "CRM_CHECK_RUN",
+    "lead_id": null,
+    "details": "Checked 5 leads: 3 High, 1 overdue, 3 missing follow-up, 2 duplicate-flagged. AI succeeded: 4/5."
+  },
+  {
+    "id": "LOG-8371C498",
+    "timestamp": "2026-12-07T17:50:53+00:00",
+    "reference_date": "2026-12-04",
+    "action_type": "AI_WARNING",
+    "lead_id": null,
+    "details": "AI unavailable/failed for 3 lead(s): Gemini API error (503): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  },
+  {
+    "id": "LOG-F23947DF",
+    "timestamp": "2026-12-07T17:50:53+00:00",
+    "reference_date": "2026-12-04",
+    "action_type": "CRM_CHECK_RUN",
+    "lead_id": null,
+    "details": "Checked 5 leads: 3 High, 1 overdue, 3 missing follow-up, 2 duplicate-flagged. AI succeeded: 2/5."
+  },
+  {
+    "id": "LOG-6096BAB2",
+    "timestamp": "2026-12-07T17:50:20+00:00",
+    "reference_date": "2026-12-04",
+    "action_type": "AI_WARNING",
+    "lead_id": null,
+    "details": "AI unavailable/failed for 5 lead(s): Gemini API error (404): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}"
+  },
+  {
+    "id": "LOG-FCF01DC4",
+    "timestamp": "2026-12-07T17:50:20+00:00",
+    "reference_date": "2026-12-04",
+    "action_type": "CRM_CHECK_RUN",
+    "lead_id": null,
+    "details": "Checked 5 leads: 2 High, 1 overdue, 3 missing follow-up, 2 duplicate-flagged. AI succeeded: 0/5."
+  },
+  {
+    "id": "LOG-A943555C",
+    "timestamp": "2026-12-07T17:47:59+00:00",
+    "reference_date": "2026-12-04",
+    "action_type": "AI_WARNING",
+    "lead_id": null,
+    "details": "AI unavailable/failed for 5 lead(s): GEMINI_API_KEY is not configured. Showing deterministic CRM checks only."
+  },
+  {
+    "id": "LOG-A1533534",
+    "timestamp": "2026-12-07T17:47:59+00:00",
+    "reference_date": "2026-12-04",
+    "action_type": "CRM_CHECK_RUN",
+    "lead_id": null,
+    "details": "Checked 5 leads: 2 High, 1 overdue, 3 missing follow-up, 2 duplicate-flagged. AI succeeded: 0/5."
+  }
+]

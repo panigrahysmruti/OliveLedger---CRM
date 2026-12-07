@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: "Fraunces", Georgia, serif;
+}
+
+:root {
+  --bg-canvas: #F4EFE6;
+  --bg-card: #FCF9F2;
+  --bg-sidebar: #20281E;
+  --border-warm: #E2D9C8;
+  --olive-primary: #4A5D3F;
+  --olive-dark: #36452E;
+  --text-ink: #242B20;
+  --text-muted: #6A6D60;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-canvas);
+  color: var(--text-ink);
+}
+
+.font-display {
+  font-family: var(--font-serif);
+}
+
+/* Subtle custom scrollbar matching warm beige */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #ECE5D8;
+}
+::-webkit-scrollbar-thumb {
+  background: #C7BFA9;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9E9680;
+}
